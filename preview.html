@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hoops local playground</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#25292b;color:#eae4d6;font:15px system-ui;min-height:100vh}header{padding:24px 32px;display:flex;align-items:center;justify-content:space-between}h1{font-size:18px;font-weight:600;margin:0}button{background:#e4c7a7;border:0;border-radius:6px;padding:10px 16px;color:#392c22;font-weight:600;cursor:pointer}main{margin:16vh auto 0;max-width:580px;padding:24px}main h2{font:36px Georgia;margin:0 0 14px}p{color:#c5ccc8;line-height:1.6}form{position:fixed;bottom:32px;left:50%;transform:translateX(-50%);width:min(660px,90vw);background:#343a3c;border-radius:14px;padding:16px;display:flex;align-items:center;gap:8px}textarea{width:100%;background:none;border:none;color:#f7eee1;font:inherit;resize:none;outline:none}form button{padding:7px 10px}
+</style>
+<header><h1>Local animation test</h1><button id="toggle">Toggle companion</button></header>
+<main><h2>A little break.</h2><p>Use Left/Right to dribble, Down to crouch, Up to jump and shoot, or hold Space and release to control power. Click the pet or drag to aim. The companion retrieves the ball and returns to its starting position.</p></main>
+<form onsubmit="return false"><textarea placeholder="Your message" aria-label="Test composer" rows="1"></textarea><button>Send</button></form>
+<script src="physics.js"></script><script src="art.js"></script><script src="content.js"></script>
+<script>document.getElementById('toggle').onclick=()=>{if(globalThis.__unofficialHoopsController){globalThis.__unofficialHoopsController.dispose();delete globalThis.__unofficialHoopsController;}else{const s=document.createElement('script');s.src='content.js';document.body.append(s);}};</script>
+</html>
+
+

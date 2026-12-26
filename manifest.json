@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Claude Hoops — unofficial",
+  "version": "0.3.0",
+  "description": "A tiny basketball companion above the prompt box. Click to play, click again to hide.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Toggle Claude Hoops",
+    "default_icon": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"}
+  },
+  "icons": {"16":"icons/16.png","32":"icons/32.png","48":"icons/48.png","128":"icons/128.png"},
+  "background": {"service_worker":"background.js"}
+}
+
+
