@@ -1,4 +1,4 @@
-# Claude Hoops (unofficial) — v0.3
+# Claude Hoops — v0.3
 
 A tiny, manually enabled basketball companion for claude.ai. Not affiliated with or endorsed by Anthropic.
 
