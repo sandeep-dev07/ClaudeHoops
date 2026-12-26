@@ -26,3 +26,7 @@ Open preview.html in a browser for a standalone, non-Claude test playground. Run
 The live composer anchor is heuristic and may require adjustment if Claude changes its website. This first prototype uses procedural 2D/2.5D artwork rather than the full original illustration or a 3D rig.
 
 
+
+## License
+
+Claude Hoops is available under the [MIT License](LICENSE).
